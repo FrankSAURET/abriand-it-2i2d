@@ -2,3 +2,8 @@
 .vscode-test/**
 .gitignore
 vsc-extension-quickstart.md
+.github/**
+scripts/**
+CLAUDE.md
+todo.md
+*.vsix

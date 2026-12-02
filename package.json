@@ -3,7 +3,7 @@
   "displayName": "ABriand IT-2I2D",
   "description": "Pack d'extensions à destination des élèves d'IT et 2I2D du lycée Aristide Briand.",
   "version": "2026.10.0",
-  "buildNumber": 2,
+  "buildNumber": 3,
   "author": {
     "name": "Frank SAURET",
     "email": "frank.sauret.prof@gmail.com",
@@ -22,7 +22,8 @@
   "scripts": {
     "compile": "tsc -p ./",
     "watch": "tsc -watch -p ./",
-    "vscode:prepublish": "npm run compile"
+    "vscode:prepublish": "npm run compile",
+    "publier": "node scripts/publier.mjs"
   },
   "activationEvents": [
     "onStartupFinished"
@@ -104,6 +105,7 @@
     "@types/node": "^20.x",
     "@types/semver": "^7.5.8",
     "@types/vscode": "^1.104.0",
+    "@vscode/vsce": "4.1.1",
     "typescript": "^5.4.5"
   }
 }

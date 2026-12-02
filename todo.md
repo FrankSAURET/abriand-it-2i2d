@@ -7,6 +7,13 @@
 
 # Journal
 
+## v2026.10.0.3
+1. ✅ Publication par Trusted Publishing (OIDC) : flux `.github/workflows/publier.yml` (étiquette `v<version>`, environnement `marketplace`, Marketplace seulement), aucun PAT.
+2. ✅ Script `npm run publier` (`scripts/publier.mjs`) : vérifie puis pose et envoie l'étiquette ; `--dry-run` construit le `.vsix`.
+3. ✅ `@vscode/vsce` figée en devDependency exacte `4.1.1` (OIDC fonctionnel).
+4. ✅ `CLAUDE.md` créé : section « Publication — Trusted Publishing, AUCUN PAT ».
+5. ⏳ Frank : déclarer la politique Trusted Publishing sur la page éditeur electropol-fr du Marketplace (`FrankSAURET/abriand-it-2i2d`, `publier.yml`, `marketplace`).
+
 ## v2026.10.0.2
 1. ✅ Télémétrie VS Code forcée à `off` dans `configurer` ; `CURRENT_VERSION` passé à 2026.10.0 pour relancer la configuration à la mise à jour.
 2. ✅ Retrait de `intellsmi.comment-translate` du pack.
