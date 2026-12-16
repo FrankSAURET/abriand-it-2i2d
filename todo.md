@@ -4,8 +4,16 @@
 2. ✅ Utiliser les contraintes CalVer et les autres contraintes locales.
 3. ✅ Ajouter l'extension `electropol-fr.drawio-diagrams-editor`.
 4. ✅ Mettre à jour le README et le changelog.
+5. ⬜ Frank : première publication sur Open VSX à la main, puis politique Trusted Publishing Open VSX (`FrankSAURET/abriand-it-2i2d`, `publier.yml`, `marketplace`).
 
 # Journal
+
+## v2026.12.0.5
+1. ✅ Publication 2026.12.0 préparée : version, CHANGELOG daté du 16 décembre 2026 (pack C/C++, Open VSX).
+2. ✅ Flux `publier.yml` : étape Open VSX (Trusted Publishing) après le Marketplace, `ovsx` 1.3.0 exacte.
+3. ✅ README : Pylance et C/C++ Extension Pack signalés absents d'Open VSX.
+4. ✅ `CLAUDE.md` : procédure Marketplace puis Open VSX.
+5. ℹ️ Open VSX refuse le Trusted Publishing tant que l'extension n'y existe pas : étape Open VSX en échec attendu cette fois, première version à déposer à la main.
 
 ## v2026.10.0.3
 1. ✅ Publication par Trusted Publishing (OIDC) : flux `.github/workflows/publier.yml` (étiquette `v<version>`, environnement `marketplace`, Marketplace seulement), aucun PAT.

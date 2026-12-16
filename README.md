@@ -25,6 +25,8 @@ Collection  d'extensions pour travailler en IT et 2I2D.
     * Aperçu de l'exécution du python.
     * Aperçu du résultat html et css en directe.
 
+Pylance et C/C++ Extension Pack n'existent pas sur Open VSX : ils ne sont pas installés avec la version du pack qui en provient.
+
 ## Confidentialité et données personnelles
 Ce pack est destiné à des élèves, dont des mineurs.
 

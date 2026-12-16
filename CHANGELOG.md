@@ -1,6 +1,11 @@
 # Change Log
 
 
+## [2026.12.0] - 16 décembre 2026
+**Nouveauté**
+* Ajout de C/C++ Extension Pack.
+* L'extension est aussi proposée sur Open VSX (VSCodium et dérivés).
+
 ## [2026.10.0] - 18 octobre 2026
 **Nouveauté**
 * Le README explique la confidentialité : télémétrie coupée par défaut et connexions réseau des extensions du pack.
