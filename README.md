@@ -13,6 +13,7 @@ Collection  d'extensions pour travailler en IT et 2I2D.
 
 ## Description
 * Fournis les outils nécessaires pour développer correctement en **Python**. 
+* Fournis le [pack C/C++ Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-extension-pack) pour développer en C et C++.
 * Fournis les outils pour programmer en **html** et **css**.
 * Fournis les outils nécessaire pour programmer les cartes **pico pi**
 * Fournis **Kablix** pour simuler les cartes arduino et pico pi.
